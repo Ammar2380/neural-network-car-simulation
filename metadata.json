@@ -1,0 +1,6 @@
+{
+  "name": "NeuralDrive AI: Self-Driving Car Simulation",
+  "description": "An advanced autonomous vehicle simulation using neural networks and genetic algorithms to learn navigation. Real-time sensor visualization, brain evolution, and environmental adaptation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
